@@ -82,6 +82,9 @@ python client.py
 - `analyze_sentiment`：分析新闻的情感倾向
 - `send_email`：发送邮件
 
+### 生成的结果
+生成的报告会存放到sentiment_reports目录下，如：该工程生成的[示例报告](https://github.com/HugoWw/MCP-EXP/blob/main/sentiment_reports/sentiment_%E5%88%86%E6%9E%90%E4%B8%8B%E5%B0%8F%E7%B1%B3yu7%E7%83%AD%E7%82%B9%E6%96%B0%E9%97%BB%EF%BC%8C%E5%B9%B6%E5%8F%91%E9%80%81%E9%82%AE%E4%BB%B6%E5%88%B0h_20250901202124.md)
+
 ## 注意事项
 根据实际项目情况修改和调整内容，（如 OpenAI API 密钥、Base URL、 SERPER_API_KEY等）为实际值。
 SERPER_API_KEY可到Serper官网注册账户获取，邮箱的话可以去163去获取，模型可以去阿里的百练平台获取。
